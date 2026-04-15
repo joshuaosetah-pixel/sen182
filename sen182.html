@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Veritas University Orientation Portal</title>
+</head>
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Student Orientation Registration Form</legend>
+
+            <!-- Full Name -->
+            <p>
+                <label for="fullname">Full Name</label><br>
+                <input type="text" id="fullname" placeholder="Enter full name" required>
+            </p>
+
+            <!-- Matric Number -->
+            <p>
+                <label for="matric">Matriculation Number</label><br>
+                <input type="text" id="matric" placeholder="VUG/XXX/0000" required>
+            </p>
+
+            <!-- Email -->
+            <p>
+                <label for="email">Email Address</label><br>
+                <input type="email" id="email" placeholder="student@veritas.edu.ng" required>
+            </p>
+
+            <!-- Age -->
+            <p>
+                <label for="age">Age</label><br>
+                <input type="number" id="age" placeholder="18">
+            </p>
+
+            <!-- Gender -->
+            <p>
+                <label>Gender</label><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+
+            <!-- Date of Birth -->
+            <p>
+                <label for="dob">Date of Birth</label><br>
+                <input type="date" id="dob">
+            </p>
+
+            <!-- Faculty Dropdown -->
+            <p>
+                <label for="faculty">Faculty</label><br>
+                <select id="faculty" required>
+                    <option value="">--Select Faculty--</option>
+                    <option value="nas">Natural & Applied Sciences</option>
+                    <option value="mgt">Management Sciences</option>
+                    <option value="soc">Social Sciences</option>
+                    <option value="law">Law</option>
+                </select>
+            </p>
+
+            <!-- Checkboxes -->
+            <p>
+                <label>Documents Brought:</label><br>
+                <input type="checkbox" id="admission" name="docs">
+                <label for="admission">Admission Letter</label><br>
+                <input type="checkbox" id="receipt" name="docs">
+                <label for="receipt">Fee Receipt</label>
+            </p>
+
+            <!-- File Upload -->
+            <p>
+                <label for="passport">Upload Passport Photo</label><br>
+                <input type="file" id="passport" accept="image/*">
+            </p>
+
+            <!-- Text Area -->
+            <p>
+                <label for="comments">Additional Comments</label><br>
+                <textarea id="comments" rows="4" cols="30"></textarea>
+            </p>
+
+            <!-- Buttons -->
+            <p>
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Clear Form">
+            </p>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
